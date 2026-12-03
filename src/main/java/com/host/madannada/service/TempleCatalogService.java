@@ -66,7 +66,7 @@ public class TempleCatalogService {
                                         "Koovala Mala & Archana",
                                         "കൂവളമാല & അർച്ചന",
                                         "Archana",
-                                        75,
+                                        25,
                                         "Offering of fresh sacred Bilva (Koovalam) leaves and garlands with Ashtottara Shatanamavali chanting."),
                         new VazhipaduItem(
                                         "mrityunjaya-homam",
