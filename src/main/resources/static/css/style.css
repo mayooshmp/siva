@@ -37,6 +37,11 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+html[lang="ml"] body {
+    font-family: 'Noto Sans Malayalam', 'Nirmala UI', sans-serif;
+    line-height: 1.8;
+}
+
 img {
     max-width: 100%;
     display: block;
@@ -141,6 +146,32 @@ a {
 .nav-links .nav-cta:hover {
     color: #1d1512;
     filter: brightness(1.06);
+}
+
+.language-switch {
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.15rem;
+    padding: 0.2rem;
+    border: 1px solid rgba(251, 245, 235, 0.25);
+    border-radius: 999px;
+}
+
+.language-option {
+    border: 0;
+    border-radius: 999px;
+    padding: 0.35rem 0.65rem;
+    background: transparent;
+    color: #fbf5eb;
+    font: inherit;
+    font-size: 0.78rem;
+    cursor: pointer;
+}
+
+.language-option.active {
+    background: var(--gold);
+    color: #1d1512;
+    font-weight: 700;
 }
 
 .nav-toggle {
@@ -1193,6 +1224,20 @@ a {
 
 /* Responsive */
 @media (max-width: 1024px) {
+    .nav-links {
+        gap: 0.45rem;
+        font-size: 0.76rem;
+    }
+
+    .nav-links .nav-cta {
+        padding: 0.4rem 0.65rem;
+    }
+
+    .language-option {
+        padding: 0.3rem 0.45rem;
+        font-size: 0.72rem;
+    }
+
     .vazhipadu-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1205,6 +1250,10 @@ a {
 }
 
 @media (max-width: 780px) {
+    .language-switch {
+        margin-left: auto;
+    }
+
     .nav-toggle {
         display: flex;
     }
@@ -1252,5 +1301,30 @@ a {
 
     .footer-mantra {
         text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-inner {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .brand {
+        gap: 0.5rem;
+    }
+
+    .brand-text strong {
+        font-size: 1rem;
+    }
+
+    .language-switch {
+        gap: 0;
+        padding: 0.12rem;
+    }
+
+    .language-option {
+        padding: 0.3rem 0.4rem;
+        font-size: 0.7rem;
     }
 }
